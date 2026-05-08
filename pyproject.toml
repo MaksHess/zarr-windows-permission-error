@@ -1,0 +1,17 @@
+[project]
+name = "zarr-windows-permission-error"
+version = "0.1.0"
+description = "Stress test to debug Windows permission race condition with zarr"
+requires-python = ">=3.11"
+dependencies = [
+    "zarr>=3.0",
+    "numpy>=1.26",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+]
+
+[tool.ty.environment]
+python = ".venv"
